@@ -1,0 +1,35 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.header{
+  background-color: rgb(85, 169, 247);
+  display: flex;
+  text-align: center;
+  align-items: center;
+  height: 60px;
+}
+.main{
+  display: flex;
+  flex-wrap: wrap;
+  padding: 30px 60px;
+
+}
+.main-content{
+  width: calc(100% / 3 * 2);
+  background-color: red ;
+  gap: 20px;
+}
+.main-sidebar{
+  width: calc(100% / 3);
+  background-color: blue;
+}
+.main-twin1{
+   width: calc(100% / 3 * 2);
+  background-color: rgb(200, 123, 123) ;
+}
+.main-twin2{
+  width: calc(100% / 3);
+  background-color: rgb(129, 129, 199);
+}

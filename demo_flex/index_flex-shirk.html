@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        width: 100vw;
+        display: flex;
+        gap: 20px;
+      }
+
+      .box {
+        /* background-color: red; */
+      }
+
+      .A {
+        flex-grow: 1;
+        flex-shrink: 1;
+        flex-basis: 100px;
+        background-color: lightblue;
+      }
+      .B {
+        flex-shrink: 2;
+        flex-basis: 200px;
+        background-color: lightcoral;
+      }
+      .C {
+        flex-shrink: 1;
+        flex-basis: 300px;
+        background-color: lightcyan;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Demo Flex-grow Flex-shirk Flex-basis</h1>
+
+    <div class="container">
+      <div class="box A">A</div>
+      <div class="box B">B</div>
+      <div class="box C">C</div>
+    </div>
+  </body>
+</html>
